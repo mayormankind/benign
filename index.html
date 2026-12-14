@@ -13,6 +13,8 @@
 </head>
 <body>
 
+<p class="demo-strip">Concept store demo. Browse, add to cart and try the checkout. No payment is taken and no orders are shipped.</p>
+
 <header>
   <div class="wrap header-in">
     <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false">
@@ -51,6 +53,7 @@
 </header>
 
 <main id="top">
+<div id="homeView">
   <!-- Hero -->
   <div class="hero">
     <div class="wrap hero-grid">
@@ -63,16 +66,16 @@
           <a class="btn btn-outline" href="#about">View lookbook</a>
         </div>
         <div class="hero-meta fade-up d3">
-          <div><strong>5-year</strong><span>Warranty</span></div>
-          <div><strong>30-day</strong><span>Returns</span></div>
-          <div><strong>Free</strong><span>Delivery over $500</span></div>
+          <div><strong>8 pieces</strong><span>In the catalogue</span></div>
+          <div><strong>Oak, wool, linen</strong><span>Natural materials</span></div>
+          <div><strong>Concept store</strong><span>Demo checkout, no payment</span></div>
         </div>
       </div>
       <figure class="hero-img fade-up d2">
         <img src="assets/img-01.jpg" alt="Cream boucle armchair in a bright Scandinavian living room with light wood floors and sheer curtains">
         <figcaption class="hero-tag">
           <small>Featured piece</small>
-          <strong>Cream Boucle Armchair</strong><span>$899</span>
+          <a href="#product/boucle"><strong>Cream Boucle Armchair</strong><span>$899</span></a>
         </figcaption>
       </figure>
     </div>
@@ -112,18 +115,18 @@
     <div class="wrap feat-grid">
       <div class="feat">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div>
-        <h3>Free delivery over $500</h3>
-        <p>Careful two-person delivery to your room of choice, with packaging taken away.</p>
+        <h3>Delivery, shown in the demo</h3>
+        <p>In this concept store, standard delivery is free on demo orders over $500 and $49 below that. Nothing is shipped.</p>
       </div>
       <div class="feat">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 1 1-1 6"/><path d="M3 4v5h5"/></svg></div>
-        <h3>30-day returns</h3>
-        <p>Live with it first. If it does not feel right within 30 days, we collect it free.</p>
+        <h3>Returns, as a concept</h3>
+        <p>A real store built from this concept could offer a returns window. This demo does not sell or collect anything.</p>
       </div>
       <div class="feat">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 5 5.5v5c0 4.6 3 8.4 7 10 4-1.6 7-5.4 7-10v-5L12 3Z"/><path d="m9 11.5 2.2 2.2L15.5 9.4"/></svg></div>
-        <h3>5-year warranty</h3>
-        <p>Frames, joinery and mechanisms covered for five years, no fine print games.</p>
+        <h3>Built around materials</h3>
+        <p>Oak, walnut, wool, linen, boucle, rattan, ceramic and sheepskin. Each product page lists what a piece is made from.</p>
       </div>
     </div>
   </section>
@@ -146,31 +149,60 @@
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="testi">
+  <!-- Materials -->
+  <section class="testi" id="materials">
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <p class="eyebrow">From our homes</p>
-          <h2>Loved in living rooms everywhere</h2>
+          <p class="eyebrow">Materials and craft</p>
+          <h2>What the pieces are made from</h2>
         </div>
+        <p>No star ratings here. The proof in this catalogue is the material, the dimensions and the finish you choose on each product page.</p>
       </div>
       <div class="testi-grid">
-        <blockquote class="quote">
-          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
-          <p>“The boucle armchair changed the whole room. It is the first seat everyone reaches for, every single evening.”</p>
-          <footer><strong>Ingrid M.</strong>Copenhagen</footer>
-        </blockquote>
-        <blockquote class="quote">
-          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
-          <p>“Our oak table has survived two years of family dinners and still looks like the day it arrived.”</p>
-          <footer><strong>Daniel R.</strong>Toronto</footer>
-        </blockquote>
-        <blockquote class="quote">
-          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
-          <p>“Delivery was gentle, the quality is obvious, and the lamp makes our evenings feel slower in the best way.”</p>
-          <footer><strong>Amara O.</strong>London</footer>
-        </blockquote>
+        <article class="quote">
+          <p>Oak and walnut</p>
+          <footer><strong>Tables</strong>Natural, smoked and oiled finishes, chosen per piece</footer>
+        </article>
+        <article class="quote">
+          <p>Wool, linen and boucle</p>
+          <footer><strong>Seating and lighting</strong>Soft, pale textiles that hold daylight in a room</footer>
+        </article>
+        <article class="quote">
+          <p>Rattan, ceramic and sheepskin</p>
+          <footer><strong>Chairs and decor</strong>Woven, glazed and natural textures for quiet corners</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Care -->
+  <section id="care">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Care and demo policies</p>
+          <h2>How this concept store works</h2>
+        </div>
+        <p>Benign is a concept demo, not a trading shop. The notes below explain what the demo shows. They are not real delivery, returns or warranty terms.</p>
+      </div>
+      <div class="care-grid">
+        <article id="care-delivery">
+          <h3>Delivery</h3>
+          <p>The demo checkout offers standard delivery, express delivery and collection so you can see how totals change. Standard delivery is free on demo orders over $500. No order is dispatched.</p>
+        </article>
+        <article id="care-returns">
+          <h3>Returns</h3>
+          <p>There is nothing to return because nothing is sold here. In a live version, the returns window and collection process would be stated on this page before anyone paid.</p>
+        </article>
+        <article id="care-warranty">
+          <h3>Warranty</h3>
+          <p>This concept store does not offer a warranty. A live store would need to publish what is covered, for how long, and how to make a claim.</p>
+        </article>
+        <article id="care-materials">
+          <h3>Materials guide</h3>
+          <p>Each product page lists the main material, dimensions and finish options for that piece. That is the place to check whether a piece suits your room.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -180,13 +212,24 @@
     <div class="wrap">
       <p class="eyebrow">The Sunday Letter</p>
       <h2>Slow interiors, once a week</h2>
-      <p>New pieces, workshop stories and 10% off your first order. One calm email on Sunday morning, never more.</p>
+      <p>New pieces and workshop stories, in the spirit of this concept. This demo form does not send or store your email.</p>
       <form class="news-form" id="newsForm">
         <input type="email" id="newsEmail" placeholder="Your email address" aria-label="Email address" required>
         <button class="btn btn-solid" type="submit">Subscribe</button>
       </form>
       <p class="news-msg" id="newsMsg" role="status"></p>
     </div>
+  </section>
+</div>
+
+  <!-- Product detail (hash route: #product/<id>) -->
+  <section id="productView" hidden>
+    <div class="wrap" id="productDetail"></div>
+  </section>
+
+  <!-- Demo checkout (hash route: #checkout) -->
+  <section id="checkoutView" hidden>
+    <div class="wrap checkout-wrap" id="checkoutRoot"></div>
   </section>
 </main>
 
@@ -199,7 +242,7 @@
       </div>
       <div>
         <h4>Shop</h4>
-        <a href="#shop">Sofas</a><a href="#shop">Armchairs</a><a href="#shop">Lighting</a><a href="#shop">Tables</a><a href="#shop">Decor</a>
+        <a href="#shop" data-shop-cat="Sofas">Sofas</a><a href="#shop" data-shop-cat="Armchairs">Armchairs</a><a href="#shop" data-shop-cat="Lighting">Lighting</a><a href="#shop" data-shop-cat="Tables">Tables</a><a href="#shop" data-shop-cat="Decor">Decor</a>
       </div>
       <div>
         <h4>Company</h4>
@@ -207,12 +250,12 @@
       </div>
       <div>
         <h4>Care</h4>
-        <a href="#shop">Delivery</a><a href="#shop">Returns</a><a href="#shop">Warranty</a><a href="#shop">Materials guide</a>
+        <a href="#care" data-care="care-delivery">Delivery</a><a href="#care" data-care="care-returns">Returns</a><a href="#care" data-care="care-warranty">Warranty</a><a href="#care" data-care="care-materials">Materials guide</a>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 Benign. All rights reserved.</span>
-      <span>Designed in Copenhagen. Delivered worldwide.</span>
+      <span>© 2026 Benign. Concept store demo.</span>
+      <span>No payment is taken and no orders are shipped.</span>
     </div>
   </div>
 </footer>
@@ -229,10 +272,10 @@
     <p class="ship-note" id="shipNote"></p>
     <div class="ship-bar"><i id="shipBar" style="width:0%"></i></div>
     <div class="total-row"><span>Subtotal</span><span id="subTotal">$0</span></div>
-    <div class="total-row"><span>Delivery</span><span id="shipCost">—</span></div>
+    <div class="total-row"><span>Delivery</span><span id="shipCost">-</span></div>
     <div class="total-row grand"><span>Total</span><span id="grandTotal">$0</span></div>
-    <button class="checkout-btn" id="checkoutBtn" disabled>Checkout</button>
-    <small>Free delivery over $500 · 30-day returns · 5-year warranty</small>
+    <button class="checkout-btn" id="checkoutBtn" disabled>Demo checkout</button>
+    <small>Concept store demo. No payment is taken. Standard delivery is free on demo orders over $500.</small>
   </div>
 </aside>
 
